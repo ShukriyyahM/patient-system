@@ -15,15 +15,15 @@ export default function Layout({ children }) {
                 <h1 className="text-2xl font-extrabold text-blue-600 tracking-wide">MediCare</h1>
                  
                  <nav className="space-y-3">
-                      <Link href="/dashboard" className="block p-2 rounded text-gray-300 hover:bg-blue-500">
+                      <Link href="/dashboard" className="block p-2 rounded text-gray-900 hover:bg-blue-500">
                             Dashboard
                       </Link>
 
-                     <Link href="/dashboard/patients" className="block p-2 rounded text-gray-300 hover:bg-blue-500">
+                     <Link href="/dashboard/patients" className="block p-2 rounded text-gray-900 hover:bg-blue-500">
                           Patients
                      </Link>
 
-                     <Link href="/dashboard/consultation" className="block p-2 rounded text-gray-300 hover:bg-blue-500">
+                     <Link href="/dashboard/consultation" className="block p-2 rounded text-gray-900 hover:bg-blue-500">
                         Consultation
                      </Link>
                  </nav>

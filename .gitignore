@@ -1,2 +1,5 @@
-# Patient data
+node_modules
+.next
+.env
+.env.local
 public/data.xlsx
