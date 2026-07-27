@@ -17,12 +17,12 @@ export default function Login() {
 
       <div className="bg-white p-8 rounded-xl shadow w-75 space-y-4">
 
-        <h2 className="text-xl font-bold text-center">Login</h2>
+        <h2 className="text-xl font-bold text-center text-gray-700">Login</h2>
 
         <select
           value={role}
           onChange={(e) => setRole(e.target.value)}
-          className="w-full p-2 border rounded"
+          className="w-full p-3 border border-gray-300 rounded-lg bg-white text-gray-900 font-medium focus:outline-none focus:ring-2 focus:ring-blue-500"
         >
           <option value="admin">Admin</option>
           <option value="doctor">Doctor</option>
